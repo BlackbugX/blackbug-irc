@@ -1,0 +1,8 @@
+# binaries are shipped as GitHub Release assets, never committed to the repo
+assets/
+*.deb
+*.rpm
+*.exe
+*.zip
+*.apk
+*.run
